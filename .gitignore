@@ -1,0 +1,8 @@
+/target/
+/bin/
+/crm.db
+/crm.db-shm
+/crm.db-wal
+/frontend/node_modules/
+/frontend/dist/
+/.azure/
